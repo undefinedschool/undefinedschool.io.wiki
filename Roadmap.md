@@ -1,6 +1,6 @@
 ## Marzo 2020 (1.0)
 
-- [ ] `feature`: todas las [notas](https://github.com/undefinedschool?utf8=%E2%9C%93&q=notes) tienen que contar con índice y link para volver al inicio
+- [ ] `feature`: todas las [notas](https://github.com/undefinedschool?utf8=%E2%9C%93&q=notes) tienen que contar con índice y link para volver al inicio ([#18](https://github.com/undefinedschool/undefinedschool.github.io/issues/18))
 - [ ] `fix`: revisar notas de Async JS ([callbacks](https://github.com/undefinedschool/notes-callbacks), [promises](https://github.com/undefinedschool/notes-es6-promises))
 - [ ] `content`: crear notas sobre
   - [ ] Closures
