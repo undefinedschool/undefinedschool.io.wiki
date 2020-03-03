@@ -9,6 +9,7 @@
   - [ ] eliminar BulmaCSS 
   - [ ] usar Eleventy + React + TailwindCSS
   - [ ] agregar medios de pago disponibles (incluyendo cryptos)
+- [ ] `enhancement`: taggear los repos de las notas
 
 ## Abril 2020
 
