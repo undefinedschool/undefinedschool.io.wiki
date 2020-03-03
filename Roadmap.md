@@ -1,0 +1,30 @@
+## Marzo 2020 (1.0)
+
+- [ ] `feature`: todas las [notas](https://github.com/undefinedschool?utf8=%E2%9C%93&q=notes) tienen que contar con índice y link para volver al inicio
+- [ ] `fix`: revisar notas de Async JS ([callbacks](https://github.com/undefinedschool/notes-callbacks), [promises](https://github.com/undefinedschool/notes-es6-promises))
+- [ ] `content`: crear notas sobre
+  - [ ] Closures
+- [ ] `feature`: Rediseño de la web
+  - [ ] eliminar BulmaCSS 
+  - [ ] usar Eleventy + React + TailwindCSS
+  - [ ] agregar medios de pago disponibles (incluyendo cryptos)
+
+## Abril 2020
+
+- [ ] `feature`: guías/notas en la plataforma
+- [ ] `feature`: descargar PDF de las guías/notas en la plataforma
+- [ ] `content`: crear notas sobre
+  - [ ] Call Stack
+  - [ ] `var` vs `let` vs `const`
+  - [ ] ES6 Rest & Spread Operator
+  - [ ] Scope
+  - [ ] Hoisting
+  - [ ] `this`
+- [ ] `feature`: suscribirse a newsletter para novedades sobre cursos/blog
+
+## Futuro
+
+- [ ] `feature`: descargar el programa del curso en PDF ([#5](https://github.com/undefinedschool/undefinedschool.github.io/issues/5))
+- [ ] `feature`: investigar cómo agregar el programa a LinkedIn
+- [ ] `feature`: sección de ejs de algoritmos en la plataforma
+- [ ] `feature`: sección de trivias/repaso en la plataforma
