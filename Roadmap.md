@@ -19,13 +19,15 @@
   - [ ] Call Stack
   - [ ] `var` vs `let` vs `const`
   - [ ] ES6 Rest & Spread Operator
-  - [ ] Scope
-  - [ ] Hoisting
-  - [ ] `this`
 - [ ] `feature`: suscribirse a newsletter para novedades sobre cursos/blog
 
 ## Futuro
 
+- [ ] `content`: crear notas sobre
+  - [ ] Scope
+  - [ ] Hoisting
+  - [ ] `this`
+  - [ ] Debugging
 - [ ] `feature`: descargar el programa del curso en PDF ([#5](https://github.com/undefinedschool/undefinedschool.github.io/issues/5))
 - [ ] `feature`: investigar cómo agregar el programa a LinkedIn
 - [ ] `feature`: sección de ejs de algoritmos en la plataforma
